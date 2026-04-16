@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MusicStream - Artistas Populares</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">
+                <h1>Artistas Populares</h1>
+            </div>
+            <button class="create-playlist-btn" id="createPlaylistBtn">+ Criar Playlist</button>
+        </div>
+
+        <!-- Podcast Card -->
+        <div class="podcast-card">
+            <h3>🎙️ Que tal Seguir um Podcast?</h3>
+            <p>Avisaremos você sobre nossos episódios</p>
+            <a href="#" class="explore-link" id="explorePodcast">Explore Podcast →</a>
+        </div>
+
+        <!-- Álbuns Populares Section -->
+        <h2 class="section-title">🎵 Álbuns Populares</h2>
+        <div class="albums-grid">
+            <!-- Álbum 1 -->
+            <div class="album-card" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" data-song-name="Legal - Centro de Privacidade">
+                <img src="https://picsum.photos/id/29/200/200" alt="Legal" class="album-cover-img">
+                <div class="album-name">Legal</div>
+                <div class="album-artist">Centro de Privacidade</div>
+            </div>
+            <!-- Álbum 2 -->
+            <div class="album-card" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" data-song-name="Política de Privacidade - Cookies">
+                <img src="https://picsum.photos/id/96/200/200" alt="Política de Privacidade" class="album-cover-img">
+                <div class="album-name">Política de Privacidade</div>
+                <div class="album-artist">Cookies</div>
+            </div>
+            <!-- Álbum 3 -->
+            <div class="album-card" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" data-song-name="Sobre anúncios - Acessibilidade">
+                <img src="https://picsum.photos/id/155/200/200" alt="Sobre anúncios" class="album-cover-img">
+                <div class="album-name">Sobre anúncios</div>
+                <div class="album-artist">Acessibilidade</div>
+            </div>
+            <!-- Álbum 4 -->
+            <div class="album-card" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" data-song-name="Português do Brasil - Idioma">
+                <img src="https://picsum.photos/id/168/200/200" alt="Português do Brasil" class="album-cover-img">
+                <div class="album-name">Português do Brasil</div>
+                <div class="album-artist">Idioma</div>
+            </div>
+        </div>
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+            <a href="#">Legal</a>
+            <a href="#">Centro de Privacidade</a>
+            <a href="#">Política de Privacidade</a>
+            <a href="#">Cookies</a>
+            <a href="#">Sobre anúncios</a>
+            <a href="#">Acessibilidade</a>
+        </div>
+
+        <div class="language-selector">
+            <span>🌐 Português do Brasil</span>
+        </div>
+
+        <!-- Artistas Populares Section -->
+        <h2 class="section-title" style="margin-top: 50px;">⭐ Artistas Populares</h2>
+        <div class="artists-grid">
+            <!-- Artista 1 - Charlie Brown Jr. -->
+            <div class="artist-card" data-artist="Charlie Brown Jr." data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3">
+                <img src="cbj.webp" alt="Charlie Brown Jr." id="cbj">
+                <div class="artist-info">
+                    <div class="artist-name">Charlie Brown Jr.</div>
+                    <div class="artist-role">artista</div>
+                </div>
+            </div>
+            <!-- Artista 2 - O Rappa -->
+            <div class="artist-card" data-artist="O Rappa" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3">
+                <img src="orp.jpg" alt="O Rappa" id="Orp">
+                <div class="artist-info">
+                    <div class="artist-name">O Rappa</div>
+                    <div class="artist-role">artista</div>
+                </div>
+            </div>
+            <!-- Artista 3 - Natiruts -->
+            <div class="artist-card" data-artist="Natiruts" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3">
+                <img src="nt.jpg" alt="Natiruts" id="nt">
+                <div class="artist-info">
+                    <div class="artist-name">Natiruts</div>
+                    <div class="artist-role">artista</div>
+                </div>
+            </div>
+            <!-- Artista 4 - Armandinho -->
+            <div class="artist-card" data-artist="Armandinho" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3">
+                <img src="arm.jpg" alt="Armandinho" id="arm">
+                <div class="artist-info">
+                    <div class="artist-name">Armandinho</div>
+                    <div class="artist-role">artista</div>
+                </div>
+            </div>
+            <!-- Artista 5 - Edu Ribeiro -->
+            <div class="artist-card" data-artist="Edu Ribeiro" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3">
+                <img src="edu.avif" alt="Edu Ribeiro" id="edu">
+                <div class="artist-info">
+                    <div class="artist-name">Edu Ribeiro</div>
+                    <div class="artist-role">artista</div>
+                </div>
+            </div>
+            <!-- Artista 6 - Maneva -->
+            <div class="artist-card" data-artist="Maneva" data-song="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3">
+                <img src="man.avif" alt="Maneva" id="man">
+                <div class="artist-info">
+                    <div class="artist-name">Maneva</div>
+                    <div class="artist-role">artista</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Player de Música Flutuante -->
+    <div class="music-player" id="musicPlayer">
+        <div class="player-content">
+            <div class="player-info">
+                <div class="player-song" id="currentSong">Nenhuma música tocando</div>
+                <div class="player-artist" id="currentArtist">Selecione uma música</div>
+            </div>
+            <div class="player-controls">
+                <button class="player-btn" id="prevBtn" title="Anterior">⏮️</button>
+                <button class="player-btn play-pause" id="playPauseBtn">▶️</button>
+                <button class="player-btn" id="nextBtn" title="Próxima">⏭️</button>
+                <button class="player-btn" id="volumeBtn" title="Mudo">🔊</button>
+            </div>
+            <div class="player-progress">
+                <span class="time-current" id="currentTime">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span class="time-total" id="totalTime">0:00</span>
+            </div>
+            <div class="volume-control">
+                <input type="range" id="volumeSlider" min="0" max="100" value="70">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
